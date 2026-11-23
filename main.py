@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Gabrielle Gervacio - FundHer Capital - KWK ML x Finance Challenge - Final Project Template.ipynb
+"""Gabrielle Gervacio - FundHer Capital - KWK Goldman Sachs Bloomberg ML x Finance Challenge - Final Project.ipynb
 ---
 ## 1. Research question (REQUIRED)
 Investors are pouring more money into venture capital and startups than ever before. In 2024, $289 billion was put into global venture capital, yet all-female teams only received 2.3% of global venture capital (Pitchfork, 2024), a much smaller share than their male counterparts. Do female-founded startups raise different amounts of venture capital than comparable male-founded startups when controlling for industry, funding stage, geography, and year? And how can ML identify gender-based disparities in venture capital funding to help investors make more equitable decisions?
